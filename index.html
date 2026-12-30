@@ -160,11 +160,11 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--gold);outline:none}
     <h2>2027년 1월, 첫 문이 열린다</h2>
   </div>
   <div class="spot">
-    <article class="feat" data-upaper-id="munteul">
+    <article class="feat">
       <img src="covers/munteul.jpg" alt="슬픔이 머무는 문틀 표지" width="480" height="720" loading="lazy">
       <div><div class="date"><small>전자책</small>1. 1</div><h3>슬픔이 머무는 문틀</h3><span class="k">중편소설</span><p>보육원에서 자란 이안과 딸 시현, 원장 강혜란. 문틀에 머문 슬픔에 관한 이야기.</p></div>
     </article>
-    <article class="feat" data-upaper-id="misikga">
+    <article class="feat">
       <img src="covers/misikga.jpg" alt="기억의 미식가 표지" width="480" height="686" loading="lazy">
       <div><div class="date"><small>전자책</small>1. 2</div><h3>기억의 미식가 : 전시된 자아</h3><span class="k">장편소설</span><p>누군가 당신의 삶을 먹고 있다.</p></div>
     </article>
@@ -407,7 +407,7 @@ let cur='전체';
 const chips=document.getElementById('chips'),shelf=document.getElementById('shelf');
 const draw=()=>{
  chips.innerHTML=cats.map((c,i)=>`<button type="button" id="c-${i}" data-c="${esc(c)}" aria-pressed="${c===cur}">${esc(c)}</button>`).join('');
- shelf.innerHTML=B.filter(b=>cur==='전체'||b[3]===cur).map(b=>`<div class="book" data-upaper-id="${esc(b[0])}">
+ shelf.innerHTML=B.filter(b=>cur==='전체'||b[3]===cur).map(b=>`<div class="book">
   <img src="covers/${b[0]}.jpg" alt="${esc(b[1])} 표지" loading="lazy" width="480" height="686">
   <h3>${esc(b[1])}</h3><span class="k">${esc(b[2])}</span>
   ${b[4]?`<p>${esc(b[4])}</p>`:''}
@@ -452,5 +452,6 @@ b.addEventListener('click',async()=>{if(on){a.pause();set(false);return}a.volume
 document.addEventListener('play',e=>{if(e.target.tagName==='VIDEO'&&on){a.pause();set(false)}},true);
 }
 </script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
 </body>
 </html>
