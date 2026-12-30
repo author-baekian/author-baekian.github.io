@@ -443,6 +443,7 @@ button:focus-visible{outline:2px solid var(--gold-light); outline-offset:3px}
 .new-num{
   display:block; margin-top:30px;
   font-family:var(--font-display); font-weight:500;
+  font-variant-numeric:lining-nums;
   font-size:1.05rem; letter-spacing:.3em; padding-left:.3em;
   color:var(--gold);
 }
@@ -525,7 +526,7 @@ button:focus-visible{outline:2px solid var(--gold-light); outline-offset:3px}
   gap:46px 28px;
   margin-top:28px;
 }
-.book{min-width:0}
+.book{min-width:0; display:flex; flex-direction:column}
 .book[hidden]{display:none}
 
 .book-cover{
@@ -551,7 +552,7 @@ button:focus-visible{outline:2px solid var(--gold-light); outline-offset:3px}
 }
 .book:hover .book-cover img{transform:scale(1.035)}
 
-.book-body{margin-top:18px}
+.book-body{margin-top:18px; display:flex; flex-direction:column; flex:1}
 .book-genre{
   margin:0;
   font-size:.78rem; letter-spacing:.16em;
@@ -566,7 +567,8 @@ button:focus-visible{outline:2px solid var(--gold-light); outline-offset:3px}
   word-break:keep-all;
 }
 .book-date{
-  margin:8px 0 0;
+  margin:auto 0 0;
+  padding-top:8px;
   font-size:.82rem; letter-spacing:.06em;
   color:var(--muted-2);
 }
