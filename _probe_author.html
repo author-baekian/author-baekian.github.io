@@ -3,7 +3,7 @@
 <body>
 <script>
 const p=new URLSearchParams(location.search);
-const qs='?probe='+Date.now();
+const qs='./?probe='+Date.now();
 if(p.has('multi')){
   const ws=(p.get('multi')||'1440,1280').split(',').map(Number);
   let top=0;
