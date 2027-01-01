@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>작가 백이안</title>
-<meta name="claude:search" content="소설가이자 수필가 백이안의 작가 홈페이지. 흑백 고전 책표지처럼 어둡고 영화 같은 분위기에, 필름 입자와 비스듬한 빛줄기, 명조 계열 글씨와 금빛 가는 선으로 꾸몄다. 작가 사진과 짧은 1인칭 소개, 2027년 1월 신간 소개, 책 표지 열아홉 권을 갈래별로 고르는 서가, 출간 계획, 작가에게 편지 쓰기와 카카오톡 오픈채팅으로 이어지는 독자 라운지, 브런치와 인스타그램으로 이어지는 연락처가 있다. 시 영상 네 편을 보는 칸과, 메뉴에서 켜는 잔잔한 피아노 배경음악도 있다.">
+<meta name="claude:search" content="소설가이자 수필가 백이안의 작가 홈페이지. 흑백 고전 책표지처럼 어둡고 영화 같은 분위기에, 필름 입자와 비스듬한 빛줄기, 명조 계열 글씨와 금빛 가는 선으로 꾸몄다. 작가 사진과 짧은 1인칭 소개, 2027년 1월 신간 소개, 책 표지 열아홉 권을 갈래별로 고르는 서가, 출간 계획, 작가에게 편지 쓰기와 카카오톡 오픈채팅으로 이어지는 독자 라운지, 브런치와 인스타그램으로 이어지는 연락처가 있다. 시 영상 다섯 편을 보는 칸과, 메뉴에서 켜는 잔잔한 피아노 배경음악도 있다.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="작가 백이안 · BAEK IAN">
 <meta property="og:description" content="글로 빚는 고요, 사유가 머무는 여백.">
@@ -226,6 +226,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--gold);outline:none}
 .clip h3{font-size:clamp(18px,2vw,22px);font-weight:400;margin:0}
 .clip p{margin:0;font-size:15px;color:var(--dim)}
 @media(max-width:820px){.reel{grid-template-columns:minmax(0,1fr);gap:40px}}
+@media(min-width:821px){.reel .clip:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - clamp(18px,2.6vw,32px))/2);justify-self:center}}
 </style>
 <section class="band film" id="film"><div class="wrap">
   <div class="head">
@@ -236,8 +237,9 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--gold);outline:none}
   <div class="reel">
     <div class="clip"><video controls playsinline preload="none" poster="films/memory.jpg" src="films/fire.mp4"></video><span class="k">FILM 01</span><h3>기억</h3><p>의자는 아직 따뜻해</p></div>
     <div class="clip"><video controls playsinline preload="none" poster="films/rings.jpg" src="films/rings.mp4"></video><span class="k">FILM 02</span><h3>나이테</h3><p>시간은 살점을 도려내며</p></div>
-    <div class="clip"><video controls playsinline preload="none" poster="films/f1.jpg" src="films/f1.mp4"></video><span class="k">FILM 03</span><h3>토끼와 달팽이의 우체통</h3><p>반듯한 인사 사이, 작은 괄호 안에</p></div>
-    <div class="clip"><video controls playsinline preload="none" poster="films/f3.jpg" src="films/f3.mp4"></video><span class="k">FILM 04</span><h3>빈손으로 내린 별</h3><p>새벽배송으로 파리채를 시켰다</p></div>
+    <div class="clip"><video controls playsinline preload="none" poster="films/silence.jpg" src="films/silence.mp4"></video><span class="k">FILM 03</span><h3>침묵과의 대화</h3><p>다문 입술의 그늘 뒤로</p></div>
+    <div class="clip"><video controls playsinline preload="none" poster="films/f1.jpg" src="films/f1.mp4"></video><span class="k">FILM 04</span><h3>토끼와 달팽이의 우체통</h3><p>반듯한 인사 사이, 작은 괄호 안에</p></div>
+    <div class="clip"><video controls playsinline preload="none" poster="films/f3.jpg" src="films/f3.mp4"></video><span class="k">FILM 05</span><h3>빈손으로 내린 별</h3><p>새벽배송으로 파리채를 시켰다</p></div>
   </div>
 </div></section>
 
