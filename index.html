@@ -130,12 +130,10 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--gold);outline:none}
 .penname .hj{display:flex;gap:30px;font-size:14px;color:var(--dim);letter-spacing:.06em}
 .penname .hj b{display:block;font-size:26px;line-height:1.4;font-weight:300;color:var(--gold)}
 .penname .mean{margin-top:14px;font-size:16px;line-height:1.8;color:#d6cebf}
-.pics{display:grid;grid-template-columns:minmax(0,1fr);gap:0;position:relative}
-.pics img{width:100%;height:auto;display:block;position:relative;filter:grayscale(1) contrast(1.1) brightness(.88)}
-.pics img:not(.doorpic){width:85%;justify-self:start;z-index:1;box-shadow:0 34px 62px #000b,0 0 0 1px #ffffff14}
-.pics img.doorpic{width:66%;justify-self:end;z-index:2;margin-top:-12%;border:8px solid var(--bg);box-shadow:0 0 0 1px rgba(201,173,128,.3),0 36px 72px #000c,0 12px 28px #0008}
+.pics{display:grid;gap:16px}
+.pics img{width:100%;height:auto;display:block;filter:grayscale(1) contrast(1.1) brightness(.88);box-shadow:0 30px 50px #0009}
 @media(min-width:821px){.about .wrap{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}.about .wrap>.pics{order:-1}}
-@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}.pics img:not(.doorpic){width:88%;box-shadow:0 22px 40px #000a,0 0 0 1px #ffffff10}.pics img.doorpic{width:64%;margin-top:-10%;border-width:5px;box-shadow:0 0 0 1px rgba(201,173,128,.28),0 24px 48px #000b,0 8px 18px #0007}}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}.pics{margin-left:calc(-1*max(6vw,18px));margin-right:calc(-1*max(6vw,18px))}.pics img{box-shadow:none;aspect-ratio:4/3;object-fit:cover;object-position:left center}}
 </style>
 <section class="band about" id="about"><div class="beam"></div><div class="wrap">
   <div>
@@ -150,7 +148,6 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--gold);outline:none}
   </div>
   <div class="pics">
     <img src="photos/cafe2.jpg" alt="낡은 벽 앞 창가에 앉아 통화하는 작가 백이안" width="960" height="540" loading="lazy">
-    <img class="doorpic" src="photos/door.jpg" alt="활짝 열린 나무 문 사이에 서 있는 작가 백이안" width="1080" height="596" loading="lazy">
   </div>
 </div></section>
 
