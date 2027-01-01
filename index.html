@@ -120,7 +120,7 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--gold);outline:none}
 
 <style>
 .about{background:var(--bg)}
-.about .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,96px);align-items:center}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,6vw,96px);align-items:stretch}
 .about .big{font-size:clamp(44px,7vw,84px);line-height:1.1;margin:26px 0 34px}
 .about .lines{font-size:clamp(20px,2.4vw,26px);line-height:1.9;margin:0}
 .about .sign{font-family:"Nanum Pen Script",cursive;font-size:42px;color:var(--gold);margin:26px 0 0;line-height:1}
@@ -129,10 +129,10 @@ nav .scroll a:hover,nav .scroll a:focus-visible{color:var(--gold);outline:none}
 .penname .hj{display:flex;gap:30px;font-size:14px;color:var(--dim);letter-spacing:.06em}
 .penname .hj b{display:block;font-size:26px;line-height:1.4;font-weight:300;color:var(--gold)}
 .penname .mean{margin-top:14px;font-size:16px;line-height:1.8;color:#d6cebf}
-.pics{display:grid;gap:16px}
+.pics{display:grid;gap:16px;position:relative}
 .pics img{width:100%;height:auto;display:block;filter:grayscale(1) contrast(1.1) brightness(.88);box-shadow:0 30px 50px #0009}
-
-@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}.pics{margin-left:calc(-1*max(6vw,18px));margin-right:calc(-1*max(6vw,18px))}.pics img{box-shadow:none}}
+@media(min-width:821px){.pics img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:left center}}
+@media(max-width:820px){.about .wrap{grid-template-columns:minmax(0,1fr)}.pics{margin-left:calc(-1*max(6vw,18px));margin-right:calc(-1*max(6vw,18px))}.pics img{box-shadow:none;aspect-ratio:4/3;object-fit:cover;object-position:left center}}
 </style>
 <section class="band about" id="about"><div class="beam"></div><div class="wrap">
   <div>
