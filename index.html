@@ -409,7 +409,7 @@ nav .logo{font-family:"Bodoni Moda",serif;font-weight:400;font-size:18px;letter-
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const buy=v=>Array.isArray(v)?`<div class="buys">${v.map(x=>`<a class="buy" href="${esc(x[1])}" target="_blank" rel="noopener">${esc(x[0])}<i aria-hidden="true">↗</i></a>`).join('')}</div>`:v?`<a class="buy" href="${esc(v)}" target="_blank" rel="noopener">교보문고 구매<i aria-hidden="true">↗</i></a>`:'';
 const B=[
- ['heundeullim','흔들림조차 너의 무늬란다','편지 에세이','수필','우리가 함께하지 못하는 시간에도','출간','',[['교보문고','https://product.kyobobook.co.kr/detail/S000222334206'],['예스24','https://www.yes24.com/product/goods/208172124'],['예스24 eBook','https://www.yes24.com/product/goods/191550978']]],
+ ['heundeullim','흔들림조차 너의 무늬란다','편지 에세이','수필','우리가 함께하지 못하는 시간에도','','',[['교보문고','https://product.kyobobook.co.kr/detail/S000222334206'],['예스24','https://www.yes24.com/product/goods/208172124'],['예스24 eBook','https://www.yes24.com/product/goods/191550978']]],
  ['munteul','슬픔이 머무는 문틀','중편소설','소설','보육원에서 자란 이안과 딸 시현, 원장 강혜란.','2027년 1월 1일','',[['교보문고 eBook','https://ebook-product.kyobobook.co.kr/ebook/E000014031726'],['예스24 eBook','https://www.yes24.com/product/goods/208359361']]],
  ['misikga','기억의 미식가 : 전시된 자아','장편소설','소설','누군가 당신의 삶을 먹고 있다.','2027년 1월 2일'],
  ['jeongjeok','정적의 호흡','엽편소설','소설','오후 두 시의 알약과 저녁 여덟 시의 자판 사이'],
@@ -438,7 +438,7 @@ const draw=()=>{
   <img src="covers/${b[0]}.jpg" alt="${esc(b[1])} 표지" loading="lazy" width="480" height="686">
   <h3>${esc(b[1])}</h3><span class="k">${esc(b[2])}</span>
   ${b[4]?`<p>${esc(b[4])}</p>`:''}
-  <span class="tag${b[5]==='출간'?' now':''}">${esc(b[5]||'2027년 1월')}</span>
+  ${b[5]===''?'':`<span class="tag${b[5]==='출간'?' now':''}">${esc(b[5]||'2027년 1월')}</span>`}
   ${b[6]?`<p class="notice">${esc(b[6])}</p>`:''}
   ${buy(b[7])}</div>`).join('');
 };
