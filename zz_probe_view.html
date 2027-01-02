@@ -1,0 +1,23 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>probe</title>
+<style>html,body{margin:0;background:#0b0a09}iframe{border:0;display:block;position:absolute;left:0;top:0}</style></head>
+<body>
+<iframe id="f"></iframe>
+<script>
+const p=new URLSearchParams(location.search);
+const w=+(p.get('w')||1440), h=+(p.get('h')||900);
+const f=document.getElementById('f');
+f.style.width=w+'px'; f.style.height=h+'px';
+f.src='./?probe='+Date.now();
+f.onload=()=>{ try{
+  const d=f.contentDocument, win=f.contentWindow;
+  if(p.get('scroll')){
+    const el=d.querySelector(p.get('scroll'));
+    if(el){ const r=el.getBoundingClientRect();
+      let y=r.top+win.scrollY-(+p.get('off')||0);
+      win.scrollTo(0,y);
+    }
+  }
+  document.title='ready '+w+'x'+h;
+}catch(e){document.title='err '+e.message;} };
+</script>
+</body></html>
